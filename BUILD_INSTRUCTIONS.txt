@@ -1,0 +1,19 @@
+DAN CHICHIF CLOTHING MANAGEMENT — ANDROID PROJECT
+
+This is an Android Studio project wrapper for the supplied offline-first web app.
+It is NOT a compiled APK.
+
+To build:
+1. Install Android Studio on a computer.
+2. Open this extracted folder (the folder containing settings.gradle).
+3. Allow Android Studio to sync Gradle and install Android SDK Platform 35 / Build Tools if prompted.
+4. Select Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. Android Studio will show the generated APK path, usually app/build/outputs/apk/debug/app-debug.apk.
+
+Notes:
+- Package ID: com.danchichif.clothing
+- Minimum Android: 6.0 (API 23)
+- This wraps the offline-capable app in an Android WebView.
+- Local data remains on that device. No cloud synchronisation or individual staff authentication is implemented.
+- The iPhone version requires a separate iOS project/build; an APK cannot run on iPhone.
+- A signed release APK should be generated for distribution after device testing.
